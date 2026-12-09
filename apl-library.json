@@ -1,20 +1,20 @@
 {
-  "name": "blackbox_recorder",
-  "package": "blackbox-recorder",
-  "version": "1.0.0",
-  "title": "مكتبة blackbox_recorder — مكتبة blackbox_recorder للغة APL للغة APL",
-  "description": "مكتبة blackbox_recorder للغة APL. كلمات عربية للغة APL تلف حزمة blackbox_recorder.",
-  "entry": "blackbox_recorder_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "blackbox-recorder"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "blackbox_recorder"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-blackbox_recorder"
+ "name": "blackbox_recorder",
+ "package": "blackbox-recorder",
+ "version": "1.0.0",
+ "title": "مكتبة blackbox_recorder للغة APL",
+ "description": "مكتبة blackbox_recorder للغة APL. كلمات عربية للغة APL تلف حزمة blackbox_recorder.",
+ "entry": "blackbox_recorder_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "blackbox-recorder"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "blackbox_recorder"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-blackbox_recorder"
 }
